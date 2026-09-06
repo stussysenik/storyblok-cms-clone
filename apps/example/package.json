@@ -1,0 +1,20 @@
+{
+  "name": "@cms/example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "seed": "tsx src/seed.ts"
+  },
+  "dependencies": {
+    "@cms/schema": "workspace:*",
+    "@cms/server": "workspace:*",
+    "@cms/bridge": "workspace:*",
+    "@cms/client": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
